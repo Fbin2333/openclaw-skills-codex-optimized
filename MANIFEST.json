@@ -1,0 +1,28 @@
+﻿{
+    "skills":  [
+                   "batch",
+                   "clawApi",
+                   "clawApiContent",
+                   "clawInChrome",
+                   "debug",
+                   "keybindings",
+                   "loop",
+                   "loremIpsum",
+                   "remember",
+                   "scheduleRemoteAgents",
+                   "simplify",
+                   "skillify",
+                   "stuck",
+                   "updateConfig",
+                   "verify",
+                   "verifyContent",
+                   "bundledSkills",
+                   "loadSkillsDir",
+                   "mcpSkillBuilders",
+                   "index"
+               ],
+    "generatedAt":  "2026-04-02T00:09:13",
+    "source":  "D:/cod/claw-code-main/src/reference_data/subsystems/skills.json",
+    "skillCount":  20,
+    "set":  "codex-optimized"
+}
